@@ -1,0 +1,35 @@
+{
+  "name": "mindease",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env.local server/dev.js",
+    "api": "node --env-file=.env.local server/index.js",
+    "build": "vite build",
+    "start": "node --env-file=.env.local server/start.js",
+    "preview": "vite preview",
+    "test:ui": "node scripts/ui-smoke.mjs",
+    "content:seed": "node --env-file=.env.local scripts/seed-content.mjs",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "lucide-react": "^1.72.0",
+    "mongoose": "^9.12.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^9",
+    "playwright": "^1.65.1",
+    "tailwindcss": "4.3.3",
+    "vite": "^8.4.0"
+  }
+}
